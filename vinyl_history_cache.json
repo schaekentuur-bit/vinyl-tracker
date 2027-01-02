@@ -1,8 +1,8 @@
 {
   "939519": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 45,
+      "num_for_sale": 43,
       "lowest_price": {
         "value": 59.9,
         "currency": "EUR"
@@ -11,31 +11,31 @@
     }
   },
   "517224": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 34,
       "lowest_price": {
-        "value": 268.27,
+        "value": 270.57,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "6127871": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 146,
+      "num_for_sale": 117,
       "lowest_price": {
-        "value": 23.25,
+        "value": 29.95,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12864584": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 30,
+      "num_for_sale": 28,
       "lowest_price": {
         "value": 30.0,
         "currency": "EUR"
@@ -44,20 +44,20 @@
     }
   },
   "2334540": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 12,
       "lowest_price": {
-        "value": 320.73,
+        "value": 323.48,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "33663000": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 102,
+      "num_for_sale": 103,
       "lowest_price": {
         "value": 99.0,
         "currency": "EUR"
@@ -66,42 +66,42 @@
     }
   },
   "34257205": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 119,
+      "num_for_sale": 94,
       "lowest_price": {
-        "value": 59.62,
+        "value": 66.08,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2521407": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 20,
+      "num_for_sale": 19,
       "lowest_price": {
-        "value": 179.0,
+        "value": 220.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "31323387": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 36,
+      "num_for_sale": 33,
       "lowest_price": {
-        "value": 32.55,
+        "value": 36.08,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12042641": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 20,
+      "num_for_sale": 18,
       "lowest_price": {
         "value": 24.9,
         "currency": "EUR"
@@ -110,7 +110,7 @@
     }
   },
   "375491": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 75,
       "lowest_price": {
@@ -121,7 +121,7 @@
     }
   },
   "14914560": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -129,20 +129,20 @@
     }
   },
   "420718": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 8,
+      "num_for_sale": 6,
       "lowest_price": {
-        "value": 119.23,
+        "value": 120.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "15276024": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 213,
+      "num_for_sale": 184,
       "lowest_price": {
         "value": 15.0,
         "currency": "EUR"
@@ -151,31 +151,31 @@
     }
   },
   "1629020": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 16,
       "lowest_price": {
-        "value": 93.0,
+        "value": 95.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "8519678": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 54,
+      "num_for_sale": 39,
       "lowest_price": {
-        "value": 65.1,
+        "value": 66.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "7801798": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 46,
+      "num_for_sale": 49,
       "lowest_price": {
         "value": 24.0,
         "currency": "EUR"
@@ -184,31 +184,31 @@
     }
   },
   "14186441": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 216,
+      "num_for_sale": 192,
       "lowest_price": {
-        "value": 17.73,
+        "value": 17.84,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2911293": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 96,
       "lowest_price": {
-        "value": 4.65,
+        "value": 4.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "152946": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 178,
+      "num_for_sale": 170,
       "lowest_price": {
         "value": 7.0,
         "currency": "EUR"
@@ -217,42 +217,42 @@
     }
   },
   "459606": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 56,
+      "num_for_sale": 57,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1549636": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 15,
+      "num_for_sale": 13,
       "lowest_price": {
-        "value": 60.45,
+        "value": 61.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "11118447": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 117,
+      "num_for_sale": 74,
       "lowest_price": {
-        "value": 18.6,
+        "value": 19.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "381988": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 12,
+      "num_for_sale": 9,
       "lowest_price": {
         "value": 300.0,
         "currency": "EUR"
@@ -261,31 +261,31 @@
     }
   },
   "439599": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 92,
+      "num_for_sale": 93,
       "lowest_price": {
-        "value": 39.97,
+        "value": 40.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "612780": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 234,
+      "num_for_sale": 231,
       "lowest_price": {
-        "value": 11.92,
+        "value": 12.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "7541569": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 151,
+      "num_for_sale": 121,
       "lowest_price": {
         "value": 21.0,
         "currency": "EUR"
@@ -294,117 +294,117 @@
     }
   },
   "10130642": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 7,
       "lowest_price": {
-        "value": 11.86,
+        "value": 11.97,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "23316872": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
-        "value": 15.46,
+        "value": 15.6,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "22048156": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 18,
+      "num_for_sale": 15,
       "lowest_price": {
-        "value": 11.16,
+        "value": 11.4,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "14031557": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 46,
       "lowest_price": {
-        "value": 14.31,
+        "value": 12.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3824539": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 9,
       "lowest_price": {
-        "value": 11.16,
+        "value": 11.4,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "475606": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 176,
+      "num_for_sale": 179,
       "lowest_price": {
-        "value": 8.33,
+        "value": 8.41,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4269045": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 49,
       "lowest_price": {
-        "value": 7.43,
+        "value": 7.59,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "455954": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 100,
       "lowest_price": {
-        "value": 7.15,
+        "value": 7.22,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "446814": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 64,
+      "num_for_sale": 59,
       "lowest_price": {
-        "value": 6.98,
+        "value": 7.13,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "589920": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 63,
       "lowest_price": {
-        "value": 11.92,
+        "value": 12.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "505097": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 78,
       "lowest_price": {
@@ -415,18 +415,18 @@
     }
   },
   "4732312": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
-        "value": 1073.08,
+        "value": 1082.28,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "36148198": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
@@ -437,117 +437,117 @@
     }
   },
   "11967456": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 40,
       "lowest_price": {
-        "value": 5.66,
+        "value": 6.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "25210735": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 26,
+      "num_for_sale": 15,
       "lowest_price": {
-        "value": 19.51,
+        "value": 19.66,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "400591": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 24,
+      "num_for_sale": 22,
       "lowest_price": {
-        "value": 48.63,
+        "value": 49.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1949857": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 262,
+      "num_for_sale": 236,
       "lowest_price": {
-        "value": 3.72,
+        "value": 3.8,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "400587": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 22,
+      "num_for_sale": 21,
       "lowest_price": {
-        "value": 186.0,
+        "value": 190.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2520300": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 171,
+      "num_for_sale": 149,
       "lowest_price": {
-        "value": 16.69,
+        "value": 16.84,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "534020": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 11,
       "lowest_price": {
-        "value": 72.94,
+        "value": 142.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "21054706": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 12,
+      "num_for_sale": 8,
       "lowest_price": {
-        "value": 27.89,
+        "value": 37.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3336797": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 5,
+      "num_for_sale": 4,
       "lowest_price": {
-        "value": 87.19,
+        "value": 93.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "28403278": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 57,
+      "num_for_sale": 31,
       "lowest_price": {
-        "value": 23.59,
+        "value": 24.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9452213": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -555,119 +555,119 @@
     }
   },
   "1203470": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 230,
+      "num_for_sale": 212,
       "lowest_price": {
-        "value": 22.9,
+        "value": 24.08,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "383777": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 29,
       "lowest_price": {
-        "value": 162.75,
+        "value": 118.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "7492229": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 63,
+      "num_for_sale": 67,
       "lowest_price": {
-        "value": 18.93,
+        "value": 19.07,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "317356": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 58,
+      "num_for_sale": 56,
       "lowest_price": {
-        "value": 37.2,
+        "value": 35.62,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "34578556": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 6,
       "lowest_price": {
-        "value": 19.53,
+        "value": 19.95,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3975953": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 69,
+      "num_for_sale": 65,
       "lowest_price": {
-        "value": 9.29,
+        "value": 9.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "30551209": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 13,
+      "num_for_sale": 10,
       "lowest_price": {
-        "value": 23.24,
+        "value": 28.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "8814849": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 9,
+      "num_for_sale": 7,
       "lowest_price": {
-        "value": 27.9,
+        "value": 28.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "23398166": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 64,
+      "num_for_sale": 59,
       "lowest_price": {
-        "value": 18.6,
+        "value": 19.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10559651": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 78,
+      "num_for_sale": 55,
       "lowest_price": {
-        "value": 19.51,
+        "value": 19.66,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "25683820": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 96,
+      "num_for_sale": 88,
       "lowest_price": {
         "value": 25.99,
         "currency": "EUR"
@@ -676,7 +676,7 @@
     }
   },
   "397167": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
@@ -695,31 +695,31 @@
     }
   },
   "402227": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 24,
       "lowest_price": {
-        "value": 6.7,
+        "value": 6.84,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "22712903": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 44,
+      "num_for_sale": 23,
       "lowest_price": {
-        "value": 9.25,
+        "value": 9.45,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "382601": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 22,
+      "num_for_sale": 21,
       "lowest_price": {
         "value": 3.99,
         "currency": "EUR"
@@ -728,7 +728,7 @@
     }
   },
   "22494431": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -739,42 +739,42 @@
     }
   },
   "1934367": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 99,
+      "num_for_sale": 97,
       "lowest_price": {
-        "value": 3.6,
+        "value": 3.63,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9847048": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 40,
+      "num_for_sale": 32,
       "lowest_price": {
-        "value": 18.59,
+        "value": 18.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2848009": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 39,
+      "num_for_sale": 40,
       "lowest_price": {
-        "value": 32.55,
+        "value": 33.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "34780535": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 21,
+      "num_for_sale": 20,
       "lowest_price": {
         "value": 25.0,
         "currency": "EUR"
@@ -783,29 +783,29 @@
     }
   },
   "12927816": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 4,
       "lowest_price": {
-        "value": 8.87,
+        "value": 8.43,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4418438": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 155,
+      "num_for_sale": 132,
       "lowest_price": {
-        "value": 2.37,
+        "value": 2.39,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3660230": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -813,20 +813,20 @@
     }
   },
   "1862215": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "65845": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 26,
+      "num_for_sale": 27,
       "lowest_price": {
         "value": 0.99,
         "currency": "EUR"
@@ -835,9 +835,9 @@
     }
   },
   "746135": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 5,
+      "num_for_sale": 4,
       "lowest_price": {
         "value": 30.0,
         "currency": "EUR"
@@ -846,53 +846,53 @@
     }
   },
   "526351": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 64,
+      "num_for_sale": 69,
       "lowest_price": {
-        "value": 18.21,
+        "value": 18.34,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3229870": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 9,
       "lowest_price": {
-        "value": 0.94,
+        "value": 0.96,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4065605": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 27,
       "lowest_price": {
-        "value": 15.65,
+        "value": 15.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "33831750": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 14,
+      "num_for_sale": 15,
       "lowest_price": {
-        "value": 11.92,
+        "value": 12.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1813006": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 18,
+      "num_for_sale": 20,
       "lowest_price": {
         "value": 850.0,
         "currency": "EUR"
@@ -901,29 +901,29 @@
     }
   },
   "3183667": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 42,
       "lowest_price": {
-        "value": 74.4,
+        "value": 66.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12895130": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 11,
+      "num_for_sale": 10,
       "lowest_price": {
-        "value": 102.29,
+        "value": 104.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "13672908": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 17,
       "lowest_price": {
@@ -934,9 +934,9 @@
     }
   },
   "223127": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 66,
+      "num_for_sale": 60,
       "lowest_price": {
         "value": 43.0,
         "currency": "EUR"
@@ -945,9 +945,9 @@
     }
   },
   "7753999": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 97,
+      "num_for_sale": 80,
       "lowest_price": {
         "value": 23.0,
         "currency": "EUR"
@@ -956,7 +956,7 @@
     }
   },
   "16170729": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
@@ -967,18 +967,18 @@
     }
   },
   "5305755": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 42,
+      "num_for_sale": 41,
       "lowest_price": {
-        "value": 3.92,
+        "value": 3.96,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "13549135": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -986,18 +986,18 @@
     }
   },
   "11827033": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 21,
+      "num_for_sale": 20,
       "lowest_price": {
-        "value": 4.76,
+        "value": 4.8,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3363252": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 9,
       "lowest_price": {
@@ -1008,284 +1008,20 @@
     }
   },
   "3214829": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 5,
+      "num_for_sale": 6,
       "lowest_price": {
-        "value": 12.23,
+        "value": 12.34,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "31334893": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 69,
-      "lowest_price": {
-        "value": 69.75,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "2893139": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 14,
-      "lowest_price": {
-        "value": 453.06,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "22645229": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 43,
-      "lowest_price": {
-        "value": 15.81,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "7264539": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 29,
-      "lowest_price": {
-        "value": 8.44,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "1137475": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 18,
-      "lowest_price": {
-        "value": 38.15,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "765072": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 26,
-      "lowest_price": {
-        "value": 7.44,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "6003779": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 4,
-      "lowest_price": {
-        "value": 238.45,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "468054": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 241,
-      "lowest_price": {
-        "value": 4.64,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "1931909": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 150,
-      "lowest_price": {
-        "value": 5.96,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "7435111": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 14,
-      "lowest_price": {
-        "value": 6.32,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "13314916": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 18,
-      "lowest_price": {
-        "value": 4.65,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "10597886": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 5,
-      "lowest_price": {
-        "value": 209.25,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "10752389": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 10,
-      "lowest_price": {
-        "value": 79.05,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "10873523": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 9,
-      "lowest_price": {
-        "value": 60.45,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "13876606": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 3,
-      "lowest_price": {
-        "value": 113.27,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "13318697": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 6,
-      "lowest_price": {
-        "value": 65.09,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "15624365": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 6,
-      "lowest_price": {
-        "value": 29.81,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "17277640": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 46,
-      "lowest_price": {
-        "value": 18.59,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "485114": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 36,
-      "lowest_price": {
-        "value": 23.85,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "1198408": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 11,
-      "lowest_price": {
-        "value": 39.33,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "598810": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 66,
-      "lowest_price": {
-        "value": 26.97,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "8954977": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 49,
-      "lowest_price": {
-        "value": 26.77,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "10456142": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 22,
-      "lowest_price": {
-        "value": 13.1,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "10395824": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 106,
-      "lowest_price": {
-        "value": 32.55,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
-  "676619": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 43,
       "lowest_price": {
         "value": 50.0,
         "currency": "EUR"
@@ -1293,19 +1029,283 @@
       "blocked_from_sale": false
     }
   },
-  "11846916": {
-    "fetched_at": "2026-12-26T11:29:52",
+  "2893139": {
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 15,
+      "num_for_sale": 14,
       "lowest_price": {
-        "value": 25.36,
+        "value": 456.95,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "22645229": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 40,
+      "lowest_price": {
+        "value": 16.15,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "7264539": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 29,
+      "lowest_price": {
+        "value": 8.51,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "1137475": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 22,
+      "lowest_price": {
+        "value": 38.48,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "765072": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 25,
+      "lowest_price": {
+        "value": 7.6,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "6003779": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 4,
+      "lowest_price": {
+        "value": 240.49,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "468054": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 241,
+      "lowest_price": {
+        "value": 4.74,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "1931909": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 152,
+      "lowest_price": {
+        "value": 6.01,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "7435111": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 14,
+      "lowest_price": {
+        "value": 6.46,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "13314916": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 18,
+      "lowest_price": {
+        "value": 4.75,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "10597886": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 5,
+      "lowest_price": {
+        "value": 213.75,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "10752389": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 11,
+      "lowest_price": {
+        "value": 80.75,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "10873523": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 10,
+      "lowest_price": {
+        "value": 48.45,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "13876606": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 4,
+      "lowest_price": {
+        "value": 114.24,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "13318697": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 6,
+      "lowest_price": {
+        "value": 66.49,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "15624365": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 8,
+      "lowest_price": {
+        "value": 30.06,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "17277640": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 44,
+      "lowest_price": {
+        "value": 18.99,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "485114": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 34,
+      "lowest_price": {
+        "value": 24.05,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "1198408": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 11,
+      "lowest_price": {
+        "value": 39.67,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "598810": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 65,
+      "lowest_price": {
+        "value": 27.55,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "8954977": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 28,
+      "lowest_price": {
+        "value": 27.35,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "10456142": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 23,
+      "lowest_price": {
+        "value": 13.22,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "10395824": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 88,
+      "lowest_price": {
+        "value": 33.0,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "676619": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 42,
+      "lowest_price": {
+        "value": 90.0,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "11846916": {
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 14,
+      "lowest_price": {
+        "value": 25.55,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "15500018": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 4,
       "lowest_price": {
@@ -1316,7 +1316,7 @@
     }
   },
   "26032708": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
@@ -1327,7 +1327,7 @@
     }
   },
   "15969889": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
@@ -1338,7 +1338,7 @@
     }
   },
   "18017281": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -1349,7 +1349,7 @@
     }
   },
   "16062321": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -1360,40 +1360,40 @@
     }
   },
   "370989": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 70,
+      "num_for_sale": 67,
       "lowest_price": {
-        "value": 1.18,
+        "value": 1.19,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4731834": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
-        "value": 172.88,
+        "value": 174.37,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "401145": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 88,
       "lowest_price": {
-        "value": 3.52,
+        "value": 3.55,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "378607": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 83,
       "lowest_price": {
@@ -1404,18 +1404,18 @@
     }
   },
   "380614": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 52,
+      "num_for_sale": 50,
       "lowest_price": {
-        "value": 4.43,
+        "value": 2.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "27884982": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 7,
       "lowest_price": {
@@ -1426,20 +1426,20 @@
     }
   },
   "8688135": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 9,
+      "num_for_sale": 6,
       "lowest_price": {
-        "value": 4.45,
+        "value": 4.54,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3105488": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 102,
+      "num_for_sale": 77,
       "lowest_price": {
         "value": 15.0,
         "currency": "EUR"
@@ -1448,9 +1448,9 @@
     }
   },
   "441165": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 70,
+      "num_for_sale": 65,
       "lowest_price": {
         "value": 1.63,
         "currency": "EUR"
@@ -1459,9 +1459,9 @@
     }
   },
   "27888051": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 13,
+      "num_for_sale": 11,
       "lowest_price": {
         "value": 21.5,
         "currency": "EUR"
@@ -1470,7 +1470,7 @@
     }
   },
   "20031742": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 7,
       "lowest_price": {
@@ -1481,9 +1481,9 @@
     }
   },
   "3105226": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 60,
+      "num_for_sale": 55,
       "lowest_price": {
         "value": 15.5,
         "currency": "EUR"
@@ -1492,7 +1492,7 @@
     }
   },
   "4475809": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 18,
       "lowest_price": {
@@ -1503,9 +1503,9 @@
     }
   },
   "3102070": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 122,
+      "num_for_sale": 67,
       "lowest_price": {
         "value": 13.75,
         "currency": "EUR"
@@ -1514,42 +1514,42 @@
     }
   },
   "9535494": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 40,
+      "num_for_sale": 39,
       "lowest_price": {
-        "value": 1.79,
+        "value": 1.8,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3102140": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 59,
       "lowest_price": {
-        "value": 14.3,
+        "value": 14.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3386133": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 87,
+      "num_for_sale": 88,
       "lowest_price": {
-        "value": 2.38,
+        "value": 2.41,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "27084564": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 53,
+      "num_for_sale": 33,
       "lowest_price": {
         "value": 10.0,
         "currency": "EUR"
@@ -1558,7 +1558,7 @@
     }
   },
   "1615490": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 176,
       "lowest_price": {
@@ -1569,20 +1569,20 @@
     }
   },
   "26309384": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 43,
+      "num_for_sale": 21,
       "lowest_price": {
-        "value": 23.85,
+        "value": 21.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "204021": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 29,
+      "num_for_sale": 30,
       "lowest_price": {
         "value": 10.98,
         "currency": "EUR"
@@ -1591,95 +1591,95 @@
     }
   },
   "20414716": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 57,
       "lowest_price": {
-        "value": 19.51,
+        "value": 19.66,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "474703": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 40,
+      "num_for_sale": 37,
       "lowest_price": {
-        "value": 98.9,
+        "value": 144.3,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "32440584": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 68,
+      "num_for_sale": 50,
       "lowest_price": {
-        "value": 27.9,
+        "value": 28.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1073329": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 47,
       "lowest_price": {
-        "value": 92.07,
+        "value": 94.05,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1559511": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 16,
+      "num_for_sale": 10,
       "lowest_price": {
-        "value": 29.81,
+        "value": 30.06,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4126519": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 73,
+      "num_for_sale": 70,
       "lowest_price": {
-        "value": 5.95,
+        "value": 6.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4914174": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 29,
+      "num_for_sale": 10,
       "lowest_price": {
-        "value": 19.53,
+        "value": 19.95,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "470912": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 82,
+      "num_for_sale": 83,
       "lowest_price": {
-        "value": 47.69,
+        "value": 3.01,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2048710": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 19,
       "lowest_price": {
@@ -1690,20 +1690,20 @@
     }
   },
   "2048352": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 32,
+      "num_for_sale": 30,
       "lowest_price": {
-        "value": 37.19,
+        "value": 37.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "25128898": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 206,
+      "num_for_sale": 184,
       "lowest_price": {
         "value": 22.0,
         "currency": "EUR"
@@ -1712,9 +1712,9 @@
     }
   },
   "367339": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 25,
+      "num_for_sale": 22,
       "lowest_price": {
         "value": 150.0,
         "currency": "EUR"
@@ -1723,53 +1723,53 @@
     }
   },
   "4073023": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 113,
+      "num_for_sale": 87,
       "lowest_price": {
-        "value": 18.58,
+        "value": 18.98,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3294598": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 16,
       "lowest_price": {
-        "value": 27.9,
+        "value": 28.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "21976249": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 38,
+      "num_for_sale": 31,
       "lowest_price": {
-        "value": 18.59,
+        "value": 18.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9258657": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 43,
+      "num_for_sale": 42,
       "lowest_price": {
-        "value": 19.51,
+        "value": 18.9,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9247160": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 113,
+      "num_for_sale": 91,
       "lowest_price": {
         "value": 15.0,
         "currency": "EUR"
@@ -1778,106 +1778,106 @@
     }
   },
   "9258642": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 49,
+      "num_for_sale": 46,
       "lowest_price": {
-        "value": 13.95,
+        "value": 14.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "26904353": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 19,
+      "num_for_sale": 22,
       "lowest_price": {
-        "value": 17.23,
+        "value": 17.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "26783426": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
-        "value": 554.82,
+        "value": 561.94,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12802012": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 48,
+      "num_for_sale": 49,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12800480": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 118,
+      "num_for_sale": 98,
       "lowest_price": {
-        "value": 13.01,
+        "value": 13.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "6736792": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 22,
+      "num_for_sale": 20,
       "lowest_price": {
-        "value": 20.46,
+        "value": 22.93,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "27356088": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 45,
+      "num_for_sale": 50,
       "lowest_price": {
-        "value": 19.51,
+        "value": 19.66,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "13377344": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 39,
+      "num_for_sale": 37,
       "lowest_price": {
-        "value": 10.22,
+        "value": 11.11,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12308370": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 112,
+      "num_for_sale": 96,
       "lowest_price": {
-        "value": 14.9,
+        "value": 15.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "20020801": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 31,
       "lowest_price": {
@@ -1888,64 +1888,64 @@
     }
   },
   "22026808": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 18,
+      "num_for_sale": 15,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9480756": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 173.9,
+        "value": 177.64,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "30428033": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 93.0,
+        "value": 174.68,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "18582520": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 4,
       "lowest_price": {
-        "value": 139.5,
+        "value": 190.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "15227004": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 56,
+      "num_for_sale": 33,
       "lowest_price": {
-        "value": 13.01,
+        "value": 13.29,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "16211818": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 35,
+      "num_for_sale": 32,
       "lowest_price": {
         "value": 15.0,
         "currency": "EUR"
@@ -1954,20 +1954,20 @@
     }
   },
   "16578819": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 27,
+      "num_for_sale": 26,
       "lowest_price": {
-        "value": 11.71,
+        "value": 9.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "16938279": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 37,
+      "num_for_sale": 38,
       "lowest_price": {
         "value": 18.0,
         "currency": "EUR"
@@ -1976,108 +1976,108 @@
     }
   },
   "31489625": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
-        "value": 37.19,
+        "value": 37.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "16026374": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 58,
+      "num_for_sale": 42,
       "lowest_price": {
-        "value": 13.95,
+        "value": 14.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "31843496": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 15,
       "lowest_price": {
-        "value": 93.0,
+        "value": 95.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "31828724": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 5,
+      "num_for_sale": 4,
       "lowest_price": {
-        "value": 69.75,
+        "value": 71.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "7435327": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 42,
+      "num_for_sale": 39,
       "lowest_price": {
-        "value": 13.01,
+        "value": 13.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "22348948": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 125,
+      "num_for_sale": 79,
       "lowest_price": {
-        "value": 17.99,
+        "value": 17.45,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9403008": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 99,
+      "num_for_sale": 67,
       "lowest_price": {
-        "value": 13.72,
+        "value": 14.01,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9402676": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 131,
+      "num_for_sale": 126,
       "lowest_price": {
-        "value": 13.3,
+        "value": 13.38,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "27840414": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 53,
+      "num_for_sale": 52,
       "lowest_price": {
-        "value": 9.3,
+        "value": 9.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "29085418": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 143,
+      "num_for_sale": 115,
       "lowest_price": {
         "value": 15.0,
         "currency": "EUR"
@@ -2086,86 +2086,86 @@
     }
   },
   "9896622": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 10,
+      "num_for_sale": 11,
       "lowest_price": {
-        "value": 167.4,
+        "value": 156.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10271326": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 4,
+      "num_for_sale": 5,
       "lowest_price": {
-        "value": 111.6,
+        "value": 109.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12270746": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 10,
+      "num_for_sale": 11,
       "lowest_price": {
-        "value": 13.9,
+        "value": 14.2,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12274680": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 16,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "23055125": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 112,
+      "num_for_sale": 85,
       "lowest_price": {
-        "value": 7.43,
+        "value": 7.59,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "23100230": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 63,
+      "num_for_sale": 60,
       "lowest_price": {
-        "value": 7.43,
+        "value": 7.59,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "238369": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 22,
+      "num_for_sale": 20,
       "lowest_price": {
-        "value": 116.25,
+        "value": 118.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "25119211": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 119,
+      "num_for_sale": 102,
       "lowest_price": {
         "value": 54.95,
         "currency": "EUR"
@@ -2174,75 +2174,75 @@
     }
   },
   "960025": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 64,
+      "num_for_sale": 60,
       "lowest_price": {
-        "value": 26.74,
+        "value": 27.31,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "12824597": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 33,
+      "num_for_sale": 38,
       "lowest_price": {
-        "value": 45.57,
+        "value": 46.55,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "26608835": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
-        "value": 13.95,
+        "value": 14.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "26584355": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 51,
+      "num_for_sale": 36,
       "lowest_price": {
-        "value": 18.27,
+        "value": 18.67,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "13053315": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 30,
+      "num_for_sale": 27,
       "lowest_price": {
-        "value": 20.46,
+        "value": 20.9,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "13208577": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 31,
+      "num_for_sale": 12,
       "lowest_price": {
-        "value": 37.41,
+        "value": 38.22,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "484030": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 30,
+      "num_for_sale": 31,
       "lowest_price": {
         "value": 35.0,
         "currency": "EUR"
@@ -2251,9 +2251,9 @@
     }
   },
   "16231042": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 43,
+      "num_for_sale": 41,
       "lowest_price": {
         "value": 47.99,
         "currency": "EUR"
@@ -2262,20 +2262,20 @@
     }
   },
   "703741": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 25,
+      "num_for_sale": 24,
       "lowest_price": {
-        "value": 15.49,
+        "value": 15.62,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "7266689": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 26,
+      "num_for_sale": 23,
       "lowest_price": {
         "value": 23.0,
         "currency": "EUR"
@@ -2284,18 +2284,18 @@
     }
   },
   "1044164": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 50,
       "lowest_price": {
-        "value": 47.69,
+        "value": 48.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10039232": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 20,
       "lowest_price": {
@@ -2306,53 +2306,50 @@
     }
   },
   "5699282": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 51,
+      "num_for_sale": 47,
       "lowest_price": {
-        "value": 16.26,
+        "value": 15.81,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "5709533": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 12,
       "lowest_price": {
-        "value": 16.74,
+        "value": 17.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "589850": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 1,
-      "lowest_price": {
-        "value": 34.99,
-        "currency": "EUR"
-      },
+      "num_for_sale": 0,
+      "lowest_price": null,
       "blocked_from_sale": false
     }
   },
   "22207354": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 16,
+      "num_for_sale": 17,
       "lowest_price": {
-        "value": 32.55,
+        "value": 33.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "386005": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 107,
+      "num_for_sale": 110,
       "lowest_price": {
         "value": 3.77,
         "currency": "EUR"
@@ -2361,9 +2358,9 @@
     }
   },
   "16132613": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 123,
+      "num_for_sale": 100,
       "lowest_price": {
         "value": 20.0,
         "currency": "EUR"
@@ -2372,9 +2369,9 @@
     }
   },
   "1464270": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 75,
+      "num_for_sale": 79,
       "lowest_price": {
         "value": 2.0,
         "currency": "EUR"
@@ -2383,9 +2380,9 @@
     }
   },
   "693037": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 40,
+      "num_for_sale": 39,
       "lowest_price": {
         "value": 3.0,
         "currency": "EUR"
@@ -2394,7 +2391,7 @@
     }
   },
   "3033070": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -2405,15 +2402,18 @@
     }
   },
   "10174337": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 0,
-      "lowest_price": null,
+      "num_for_sale": 1,
+      "lowest_price": {
+        "value": 149.0,
+        "currency": "EUR"
+      },
       "blocked_from_sale": false
     }
   },
   "22336765": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2421,9 +2421,9 @@
     }
   },
   "6647916": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 2,
+      "num_for_sale": 3,
       "lowest_price": {
         "value": 0.75,
         "currency": "EUR"
@@ -2432,18 +2432,18 @@
     }
   },
   "20619157": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 26,
+      "num_for_sale": 12,
       "lowest_price": {
-        "value": 25.0,
+        "value": 24.18,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "20433880": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
@@ -2454,26 +2454,26 @@
     }
   },
   "22785002": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
+    "stats": {
+      "num_for_sale": 1,
+      "lowest_price": {
+        "value": 198.0,
+        "currency": "EUR"
+      },
+      "blocked_from_sale": false
+    }
+  },
+  "26234072": {
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
       "blocked_from_sale": false
     }
   },
-  "26234072": {
-    "fetched_at": "2026-12-26T11:29:52",
-    "stats": {
-      "num_for_sale": 4,
-      "lowest_price": {
-        "value": 51.45,
-        "currency": "EUR"
-      },
-      "blocked_from_sale": false
-    }
-  },
   "10320776": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2481,18 +2481,18 @@
     }
   },
   "11745367": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 2,
+      "num_for_sale": 1,
       "lowest_price": {
-        "value": 49.99,
+        "value": 58.97,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "27135846": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2500,7 +2500,7 @@
     }
   },
   "26449052": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2508,7 +2508,7 @@
     }
   },
   "2267945": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 7,
       "lowest_price": {
@@ -2519,7 +2519,7 @@
     }
   },
   "2084461": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 9,
       "lowest_price": {
@@ -2530,20 +2530,20 @@
     }
   },
   "3469887": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 28.37,
+        "value": 28.54,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2375621": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 13,
+      "num_for_sale": 12,
       "lowest_price": {
         "value": 12.5,
         "currency": "EUR"
@@ -2552,9 +2552,9 @@
     }
   },
   "30376355": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 8,
+      "num_for_sale": 5,
       "lowest_price": {
         "value": 26.99,
         "currency": "EUR"
@@ -2563,18 +2563,18 @@
     }
   },
   "1265189": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 11,
+      "num_for_sale": 10,
       "lowest_price": {
-        "value": 52.95,
+        "value": 58.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "21119311": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
@@ -2585,18 +2585,18 @@
     }
   },
   "22978889": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 11,
+      "num_for_sale": 10,
       "lowest_price": {
-        "value": 7.39,
+        "value": 6.6,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2103788": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 8,
       "lowest_price": {
@@ -2607,20 +2607,20 @@
     }
   },
   "1770697": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 42,
+      "num_for_sale": 43,
       "lowest_price": {
-        "value": 19.9,
+        "value": 19.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1297507": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 37,
+      "num_for_sale": 38,
       "lowest_price": {
         "value": 40.0,
         "currency": "EUR"
@@ -2629,108 +2629,108 @@
     }
   },
   "17885617": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 90,
+      "num_for_sale": 86,
       "lowest_price": {
-        "value": 17.66,
+        "value": 22.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1220700": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 139.49,
+        "value": 140.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "18825352": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 93,
+      "num_for_sale": 71,
       "lowest_price": {
-        "value": 22.11,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1827139": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 12,
       "lowest_price": {
-        "value": 27.9,
+        "value": 28.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "15703648": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 56,
+      "num_for_sale": 33,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1443701": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 21,
+      "num_for_sale": 20,
       "lowest_price": {
-        "value": 18.6,
+        "value": 19.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9307146": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 94,
+      "num_for_sale": 77,
       "lowest_price": {
-        "value": 17.87,
+        "value": 17.73,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "17650882": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 51.15,
+        "value": 52.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9299636": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 27,
+      "num_for_sale": 15,
       "lowest_price": {
-        "value": 29.74,
+        "value": 30.38,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "401816": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 24,
+      "num_for_sale": 25,
       "lowest_price": {
         "value": 1.0,
         "currency": "EUR"
@@ -2739,9 +2739,9 @@
     }
   },
   "23005994": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 45,
+      "num_for_sale": 24,
       "lowest_price": {
         "value": 22.9,
         "currency": "EUR"
@@ -2750,7 +2750,7 @@
     }
   },
   "361323": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 45,
       "lowest_price": {
@@ -2761,9 +2761,9 @@
     }
   },
   "2691711": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 12,
+      "num_for_sale": 13,
       "lowest_price": {
         "value": 25.0,
         "currency": "EUR"
@@ -2772,9 +2772,9 @@
     }
   },
   "952645": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 17,
+      "num_for_sale": 18,
       "lowest_price": {
         "value": 3.0,
         "currency": "EUR"
@@ -2783,7 +2783,7 @@
     }
   },
   "20794702": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -2794,7 +2794,7 @@
     }
   },
   "3100518": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
@@ -2805,42 +2805,42 @@
     }
   },
   "26658734": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
-        "value": 37.84,
+        "value": 38.66,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "28648639": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
-        "value": 37.73,
+        "value": 38.54,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "26918048": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 2,
       "lowest_price": {
-        "value": 37.88,
+        "value": 38.69,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1201387": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 25,
+      "num_for_sale": 28,
       "lowest_price": {
         "value": 2.99,
         "currency": "EUR"
@@ -2849,18 +2849,18 @@
     }
   },
   "24606677": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 13,
       "lowest_price": {
-        "value": 16.74,
+        "value": 17.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "25287358": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2868,18 +2868,18 @@
     }
   },
   "2693688": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 21,
+      "num_for_sale": 20,
       "lowest_price": {
-        "value": 2.91,
+        "value": 3.6,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "16254322": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2887,7 +2887,7 @@
     }
   },
   "3925863": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 4,
       "lowest_price": {
@@ -2898,7 +2898,7 @@
     }
   },
   "735833": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 29,
       "lowest_price": {
@@ -2909,7 +2909,7 @@
     }
   },
   "15311529": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -2917,9 +2917,9 @@
     }
   },
   "6848587": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 65,
+      "num_for_sale": 45,
       "lowest_price": {
         "value": 14.99,
         "currency": "EUR"
@@ -2928,31 +2928,31 @@
     }
   },
   "4634884": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 10,
+      "num_for_sale": 9,
       "lowest_price": {
-        "value": 2.38,
+        "value": 2.41,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "634218": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 100,
+      "num_for_sale": 99,
       "lowest_price": {
-        "value": 2.38,
+        "value": 2.41,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1201716": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 37,
+      "num_for_sale": 35,
       "lowest_price": {
         "value": 6.9,
         "currency": "EUR"
@@ -2961,31 +2961,31 @@
     }
   },
   "1066027": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 86,
+      "num_for_sale": 82,
       "lowest_price": {
-        "value": 1.19,
+        "value": 1.2,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9124039": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 38,
+      "num_for_sale": 39,
       "lowest_price": {
-        "value": 18.0,
+        "value": 17.59,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2689368": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 24,
+      "num_for_sale": 23,
       "lowest_price": {
         "value": 0.47,
         "currency": "EUR"
@@ -2994,7 +2994,7 @@
     }
   },
   "2972649": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 13,
       "lowest_price": {
@@ -3005,31 +3005,31 @@
     }
   },
   "3351778": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 25,
+      "num_for_sale": 23,
       "lowest_price": {
-        "value": 93.0,
+        "value": 120.7,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "268090": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 79,
+      "num_for_sale": 78,
       "lowest_price": {
-        "value": 11.16,
+        "value": 11.4,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "22556825": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 65,
+      "num_for_sale": 67,
       "lowest_price": {
         "value": 37.8,
         "currency": "EUR"
@@ -3038,40 +3038,40 @@
     }
   },
   "688267": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 43,
+      "num_for_sale": 44,
       "lowest_price": {
-        "value": 7.44,
+        "value": 7.6,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "5557406": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 14,
+      "num_for_sale": 13,
       "lowest_price": {
-        "value": 18.85,
+        "value": 19.01,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "625331": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 58,
       "lowest_price": {
-        "value": 7.44,
+        "value": 7.6,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "6102279": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -3082,31 +3082,31 @@
     }
   },
   "840158": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 36,
+      "num_for_sale": 35,
       "lowest_price": {
-        "value": 9.3,
+        "value": 14.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2560004": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 10,
+      "num_for_sale": 9,
       "lowest_price": {
-        "value": 36.27,
+        "value": 37.05,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "339574": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 19,
+      "num_for_sale": 18,
       "lowest_price": {
         "value": 110.0,
         "currency": "EUR"
@@ -3115,73 +3115,73 @@
     }
   },
   "1635232": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 24,
+      "num_for_sale": 23,
       "lowest_price": {
-        "value": 29.27,
+        "value": 29.48,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2070894": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 21,
+      "num_for_sale": 24,
       "lowest_price": {
-        "value": 22.76,
+        "value": 22.93,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "15388111": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 12,
       "lowest_price": {
-        "value": 18.14,
+        "value": 17.09,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2034523": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
-        "value": 45.57,
+        "value": 75.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "4179730": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 17,
       "lowest_price": {
-        "value": 96.21,
+        "value": 98.28,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1634156": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 17,
+      "num_for_sale": 19,
       "lowest_price": {
-        "value": 32.54,
+        "value": 33.24,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2341640": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 7,
       "lowest_price": {
@@ -3192,20 +3192,20 @@
     }
   },
   "2206780": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 39,
+      "num_for_sale": 38,
       "lowest_price": {
-        "value": 45.57,
+        "value": 46.55,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "25133437": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 82,
+      "num_for_sale": 74,
       "lowest_price": {
         "value": 31.0,
         "currency": "EUR"
@@ -3214,106 +3214,106 @@
     }
   },
   "3782742": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 17,
       "lowest_price": {
-        "value": 55.8,
+        "value": 57.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10821533": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 96,
+      "num_for_sale": 72,
       "lowest_price": {
-        "value": 22.76,
+        "value": 22.93,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10996313": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 19,
+      "num_for_sale": 18,
       "lowest_price": {
-        "value": 41.73,
+        "value": 47.49,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "15841340": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 44,
       "lowest_price": {
-        "value": 17.82,
+        "value": 17.98,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10305796": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 4,
       "lowest_price": {
-        "value": 279.0,
+        "value": 285.0,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "13713464": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
-        "value": 209.2,
+        "value": 213.7,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9603231": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3333076": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 6,
       "lowest_price": {
-        "value": 88.35,
+        "value": 90.25,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "376138": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 170,
+      "num_for_sale": 165,
       "lowest_price": {
-        "value": 3.26,
+        "value": 3.33,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2590105": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 34,
       "lowest_price": {
@@ -3324,7 +3324,7 @@
     }
   },
   "501415": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 22,
       "lowest_price": {
@@ -3335,29 +3335,29 @@
     }
   },
   "6986271": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 19,
+      "num_for_sale": 18,
       "lowest_price": {
-        "value": 46.5,
+        "value": 47.5,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "495681": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 101,
+      "num_for_sale": 98,
       "lowest_price": {
-        "value": 11.16,
+        "value": 11.4,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "8961614": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 94,
       "lowest_price": {
@@ -3368,42 +3368,42 @@
     }
   },
   "445878": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 6,
       "lowest_price": {
-        "value": 137.06,
+        "value": 138.23,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9057753": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 101,
+      "num_for_sale": 80,
       "lowest_price": {
-        "value": 26.99,
+        "value": 23.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "2024524": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 19,
+      "num_for_sale": 16,
       "lowest_price": {
-        "value": 42.76,
+        "value": 43.68,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "9359884": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 164,
+      "num_for_sale": 121,
       "lowest_price": {
         "value": 15.0,
         "currency": "EUR"
@@ -3412,51 +3412,51 @@
     }
   },
   "13488794": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 1,
+      "num_for_sale": 2,
       "lowest_price": {
-        "value": 37.19,
+        "value": 35.14,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1469334": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 28,
+      "num_for_sale": 26,
       "lowest_price": {
-        "value": 6.8,
+        "value": 6.85,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "6275103": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 56,
+      "num_for_sale": 54,
       "lowest_price": {
-        "value": 23.85,
+        "value": 24.05,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "382417": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 83,
+      "num_for_sale": 86,
       "lowest_price": {
-        "value": 5.96,
+        "value": 6.01,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "17896735": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 72,
       "lowest_price": {
@@ -3467,7 +3467,7 @@
     }
   },
   "864382": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -3478,7 +3478,7 @@
     }
   },
   "13670805": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -3489,7 +3489,7 @@
     }
   },
   "4194515": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 23,
       "lowest_price": {
@@ -3500,31 +3500,31 @@
     }
   },
   "1982122": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 18,
+      "num_for_sale": 16,
       "lowest_price": {
-        "value": 59.62,
+        "value": 60.13,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10533002": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 18,
+      "num_for_sale": 15,
       "lowest_price": {
-        "value": 21.7,
+        "value": 22.16,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "10518961": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 83,
+      "num_for_sale": 51,
       "lowest_price": {
         "value": 18.49,
         "currency": "EUR"
@@ -3533,31 +3533,31 @@
     }
   },
   "238877": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 72,
+      "num_for_sale": 74,
       "lowest_price": {
-        "value": 3.58,
+        "value": 4.81,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "6063431": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 34,
+      "num_for_sale": 35,
       "lowest_price": {
-        "value": 11.92,
+        "value": 12.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "1217497": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 18,
+      "num_for_sale": 17,
       "lowest_price": {
         "value": 8.0,
         "currency": "EUR"
@@ -3566,9 +3566,9 @@
     }
   },
   "8953011": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 132,
+      "num_for_sale": 92,
       "lowest_price": {
         "value": 22.95,
         "currency": "EUR"
@@ -3577,18 +3577,18 @@
     }
   },
   "804778": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 32,
+      "num_for_sale": 31,
       "lowest_price": {
-        "value": 0.93,
+        "value": 0.95,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "8212247": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 8,
       "lowest_price": {
@@ -3599,18 +3599,18 @@
     }
   },
   "1410402": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 42,
       "lowest_price": {
-        "value": 17.87,
+        "value": 18.03,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "3480688": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 29,
       "lowest_price": {
@@ -3621,29 +3621,29 @@
     }
   },
   "14950419": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 70.38,
+        "value": 70.74,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "66534": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 69,
+      "num_for_sale": 70,
       "lowest_price": {
-        "value": 1.19,
+        "value": 1.2,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "11860171": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 69,
       "lowest_price": {
@@ -3654,40 +3654,40 @@
     }
   },
   "12773291": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 232,
+      "num_for_sale": 225,
       "lowest_price": {
-        "value": 16.74,
+        "value": 17.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "22031233": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 22,
+      "num_for_sale": 23,
       "lowest_price": {
-        "value": 65.08,
+        "value": 55.1,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "14713017": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 74,
+      "num_for_sale": 75,
       "lowest_price": {
-        "value": 9.29,
+        "value": 18.04,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "21374590": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 3,
       "lowest_price": {
@@ -3698,7 +3698,7 @@
     }
   },
   "22865237": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 1,
       "lowest_price": {
@@ -3709,7 +3709,7 @@
     }
   },
   "22943018": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -3717,7 +3717,7 @@
     }
   },
   "30188873": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -3725,18 +3725,18 @@
     }
   },
   "30244973": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 5,
       "lowest_price": {
-        "value": 74.99,
+        "value": 69.99,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "30215912": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
       "num_for_sale": 0,
       "lowest_price": null,
@@ -3744,20 +3744,20 @@
     }
   },
   "10090232": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 123,
+      "num_for_sale": 98,
       "lowest_price": {
-        "value": 23.25,
+        "value": 23.75,
         "currency": "EUR"
       },
       "blocked_from_sale": false
     }
   },
   "7055196": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 66,
+      "num_for_sale": 45,
       "lowest_price": {
         "value": 12.95,
         "currency": "EUR"
@@ -3766,9 +3766,9 @@
     }
   },
   "12442614": {
-    "fetched_at": "2026-12-26T11:29:52",
+    "fetched_at": "2027-01-02T11:59:00",
     "stats": {
-      "num_for_sale": 110,
+      "num_for_sale": 102,
       "lowest_price": {
         "value": 24.0,
         "currency": "EUR"
